@@ -41,6 +41,8 @@ h2{font-size:clamp(2rem,3.6vw,2.75rem)}
 /* utility bar */
 .utility{background:var(--slate-deep);border-bottom:1px solid var(--line-dark)}
 .utility .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;font-size:.8125rem;color:var(--cream-dim);flex-wrap:wrap;row-gap:2px}
+.utility a{color:inherit;text-decoration:underline;text-decoration-color:var(--clay);text-underline-offset:3px}
+.utility a:hover{color:var(--clay-soft)}
 
 /* nav */
 header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--slate) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line-dark)}
